@@ -70,7 +70,7 @@ class NoteDetail(Resource):
         user_id = session.get('user_id')
         note = Note.query.get(note_id)
         
-        # Access Control (Rubric Requirement)
+       
         if not note or note.user_id != user_id:
             return {"error": "Not found or unauthorized"}, 404
             
